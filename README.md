@@ -17,7 +17,7 @@ Repositório: https://github.com/luanotoni/gpn-plataforma-entregas
 
 | Artefato | Onde está |
 |---|---|
-| Relatório final | `relatorio/relatorio.pdf` |
+| Relatório final | `relatorio/GPN - Trabalho em Grupo - Plataforma de Entregas (Tema 7).pdf` (no AVA vai como PDF separado do ZIP) |
 | Modelos BPMN editáveis (BPMN 2.0 XML) | `processos/bpmn/` |
 | Exportações dos diagramas (PNG e SVG) | `processos/imagens/` |
 | Slides da apresentação (PDF) | `apresentacao/` |
@@ -54,15 +54,17 @@ Cada integrante faz a descrição, o BPMN, a validação (traces) e as telas dos
 
 ## Estrutura do ZIP de entrega
 
+O relatório vai no AVA como PDF separado. O ZIP leva o resto:
+
 ```
-relatorio.pdf
 processos/      # .bpmn + imagens
-apresentacao/   # slides em PDF
+apresentacao/   # slides em PDF e PPTX
+prototipos/     # capturas das telas
 README.md       # este arquivo
 ```
 
 ## Como acessar
 
-- Relatório: `relatorio/relatorio.pdf`.
+- Relatório: `relatorio/GPN - Trabalho em Grupo - Plataforma de Entregas (Tema 7).pdf`.
 - Diagramas: abrir os `.bpmn` de `processos/bpmn/` no [bpmn.io](https://demo.bpmn.io) ou no Camunda Modeler; as imagens estão em `processos/imagens/`.
 - Protótipo: link do Figma acima, sem login. O sistema navegável também abre direto no navegador.
