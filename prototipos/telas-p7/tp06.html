@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{width:1568px;height:640px;display:flex;background:var(--p50)}
+.menu{width:234px;background:var(--p900);color:#fff;padding:28px 18px;display:flex;flex-direction:column;gap:8px}
+.logo{display:flex;gap:12px;align-items:center;margin-bottom:26px}.logo .s{width:42px;height:42px;border-radius:10px;background:var(--r700)}
+.logo b{font-size:19px;font-weight:800;display:block}.logo span{font-size:12px;color:#9cc7c1;font-weight:700}
+.mi{padding:13px 14px;border-radius:12px;font-weight:700;color:#cfe3e0;display:flex;justify-content:space-between}.mi.on{background:#16514d;color:#fff}
+.badge{background:var(--m500);color:var(--tinta);border-radius:8px;padding:0 8px;font-size:12px;font-weight:800}
+.main{flex:1;padding:34px 40px;display:flex;flex-direction:column}
+h1{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.cols{display:flex;gap:24px;margin-top:20px;flex:1}
+.list{width:470px;display:flex;flex-direction:column;gap:10px}
+.it{background:#fff;border:1px solid var(--c100);border-radius:12px;padding:12px 14px;box-shadow:var(--sombra)}
+.it.on{border:2px solid var(--p700)}
+.det{flex:1;background:#fff;border-radius:16px;border:1px solid var(--c100);box-shadow:var(--sombra);padding:20px 24px;display:flex;flex-direction:column;gap:14px}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--c100);border-bottom:1px solid var(--c100)}
+.kv b{display:block;font-size:14px;margin-top:2px}
+.steps{display:flex;gap:0}
+.sp{flex:1;position:relative;padding-top:34px;font-size:12.5px;font-weight:700;padding-right:8px}
+.sp::before{content:"✓";position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--p700);color:#fff;display:grid;place-items:center;font-size:13px}
+.sp::after{content:"";position:absolute;top:12px;left:30px;right:6px;height:2px;background:var(--p700)}
+.sp:last-child::after{display:none}
+.sp.pend::before{content:"";background:#fff;border:2px solid var(--c300)}.sp.pend{color:var(--c600)}.sp.pend::after{background:var(--c300)}
+.sp.now::after{background:var(--c300)}
+.sp span{display:block;font-weight:500;color:var(--c600);font-size:11.5px}
+.b2{height:46px;padding:0 18px;border-radius:12px;display:inline-grid;place-items:center;font-weight:800}
+</style></head><body>
+<div class="menu"><div class="logo"><div class="s" style="display:grid;place-items:center"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 20 C 9 8, 15 18, 20 6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="5" cy="20" r="3" fill="#fff"/><circle cx="20" cy="6" r="3" fill="#F5B700"/></svg></div><div><b>rotarango</b><span>backoffice</span></div></div>
+<div class="mi">Cadastros</div><div class="mi">Atendimento</div><div class="mi on">Ocorrências <span class="badge">1</span></div><div class="mi">Repasses</div></div>
+<div class="main">
+<div class="lbl" style="color:var(--p700)">Suporte · segunda-feira, 07/12</div>
+<div class="row"><h1>Ocorrências</h1><span class="chip in" style="font-size:12.5px">Cancelamentos e estornos tratados pela plataforma (P7)</span></div>
+<div class="cols">
+ <div class="list">
+  <div class="it on"><div class="row"><span class="mono" style="font-size:16px">#4826</span><span class="chip al">Estorno solicitado</span></div><div class="muted" style="margin-top:4px">Restaurante sem resposta em 30 min (P5) · 20:01</div></div>
+  <div class="it"><div class="row"><span class="mono" style="font-size:16px">#4830</span><span class="chip ok">Estorno confirmado</span></div><div class="muted" style="margin-top:4px">Cancelado pelo cliente antes do aceite · 19:21</div></div>
+  <div class="it"><div class="row"><span class="mono" style="font-size:16px">#4819</span><span class="chip ok">Estorno confirmado</span></div><div class="muted" style="margin-top:4px">Devolução depois de cliente não localizado (P6) · 18:47</div></div>
+  <div class="it"><div class="row"><span class="mono" style="font-size:16px">#4807</span><span class="chip ok">Estorno confirmado</span></div><div class="muted" style="margin-top:4px">Recusado pelo restaurante (P5) · 18:10</div></div>
+ </div>
+ <div class="det">
+  <div class="row"><div><span class="mono" style="font-size:22px">#4826</span> <span class="muted" style="margin-left:8px">Ana Souza · Pizzaria Bom Sabor</span></div><span class="chip er">Pedido cancelado</span></div>
+  <div class="kv"><div><span class="lbl">Origem</span><b>P5 · prazo do restaurante</b></div><div><span class="lbl">Motivo</span><b>30 min sem resposta</b></div><div><span class="lbl">Estorno cabível?</span><b style="color:var(--ok)">Sim · integral</b></div><div><span class="lbl">Valor</span><b>R$ 61,40 · cartão 4418</b></div></div>
+  <div class="lbl">Andamento no P7</div>
+  <div class="steps">
+   <div class="sp">Verificar status do pedido<span>20:01 · pago, sem aceite</span></div>
+   <div class="sp">Realizar cancelamento<span>20:01 · restaurante e cliente avisados</span></div>
+   <div class="sp now">Enviar solicitação de estorno<span>20:01 · gateway</span></div>
+   <div class="sp pend">Receber confirmação do estorno<span>aguardando o gateway</span></div>
+   <div class="sp pend">Comunicar estorno<span>aviso ao cliente</span></div>
+  </div>
+  <div class="row" style="margin-top:auto;padding-top:12px;border-top:1px solid var(--c100)">
+   <span class="muted">Ocorrência <span class="mono" style="color:var(--tinta)">OC-2294</span> registrada para o repasse da semana (P8)</span>
+   <span><span class="b2" style="border:2px solid var(--p700);color:var(--p700);margin-right:8px">Ver transação</span><span class="b2" style="background:var(--p700);color:#fff">Abrir pedido</span></span></div>
+ </div>
+</div></div></body></html>
