@@ -20,7 +20,7 @@ Repositório: https://github.com/luanotoni/gpn-plataforma-entregas
 | Relatório final | `relatorio/GPN - Trabalho em Grupo - Plataforma de Entregas (Tema 7).pdf` (no AVA vai dentro do ZIP e também como PDF separado) |
 | Modelos BPMN editáveis (BPMN 2.0 XML) | `processos/bpmn/` |
 | Exportações dos diagramas (PNG e SVG) | `processos/imagens/` |
-| Slides da apresentação (PDF) | `apresentacao/` |
+| Slides da apresentação (PDF e PPTX) | `apresentacao/` |
 | Protótipos de interface | [Figma](https://press-dash-03238535.figma.site/) e `prototipos/` |
 | Sistema navegável (P2, P4, P5, P6 e P8) | https://rotarango-demo.vercel.app/ ([código](https://github.com/guihocosta/rotarango-demo)) |
 
