@@ -17,7 +17,7 @@ Repositório: https://github.com/luanotoni/gpn-plataforma-entregas
 
 | Artefato | Onde está |
 |---|---|
-| Relatório final | `relatorio/GPN - Trabalho em Grupo - Plataforma de Entregas (Tema 7).pdf` (no AVA vai como PDF separado do ZIP) |
+| Relatório final | `relatorio/GPN - Trabalho em Grupo - Plataforma de Entregas (Tema 7).pdf` (no AVA vai dentro do ZIP e também como PDF separado) |
 | Modelos BPMN editáveis (BPMN 2.0 XML) | `processos/bpmn/` |
 | Exportações dos diagramas (PNG e SVG) | `processos/imagens/` |
 | Slides da apresentação (PDF) | `apresentacao/` |
@@ -54,9 +54,10 @@ Cada integrante faz a descrição, o BPMN, a validação (traces) e as telas dos
 
 ## Estrutura do ZIP de entrega
 
-O relatório vai no AVA como PDF separado. O ZIP leva o resto:
+O relatório vai no AVA dentro do ZIP e também como PDF separado.
 
 ```
+relatorio/      # relatório final em PDF
 processos/      # .bpmn + imagens
 apresentacao/   # slides em PDF e PPTX
 prototipos/     # capturas das telas
