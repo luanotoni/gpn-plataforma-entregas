@@ -1,6 +1,6 @@
 # Identidade visual da RotaRango
 
-Fonte única para o protótipo no Figma e para os slides. Os esboços em `esbocos/esbocos.html` já usam estes valores.
+Fonte única para o protótipo no Figma e para os slides.
 
 ## Ideia
 
@@ -92,7 +92,7 @@ Mostarda nunca é cor de texto sobre fundo branco (1,8 : 1). Sobre fundo escuro,
 - **Símbolo:** quadrado de cantos arredondados em pimenta. Dentro, uma rota branca em curva que sai de um ponto branco e termina num ponto mostarda (o destino).
 - **Escrita:** tudo em minúsculas, em Plus Jakarta Sans 800, com "rota" em petróleo e "rango" em pimenta.
 - **Sobre fundo escuro** (menu web, modo escuro, slide de abertura), a escrita fica **toda branca**: pimenta e petróleo não têm contraste ali. O símbolo continua pimenta.
-- O SVG do símbolo está no cabeçalho de `esbocos/esbocos.html`.
+- O SVG do símbolo está em `logo-simbolo.svg`.
 
 ## Para os slides
 
